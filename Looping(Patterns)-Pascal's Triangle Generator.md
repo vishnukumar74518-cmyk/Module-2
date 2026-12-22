@@ -48,7 +48,7 @@ for i in range(n):
 ```
 ## Output
 ```python
- 1
+    1
    1 1
   1 2 1
  1 3 3 1
