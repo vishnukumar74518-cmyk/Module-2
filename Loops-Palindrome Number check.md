@@ -31,7 +31,7 @@ else:
     print("Not a Palindrome")
 ```
 ## Output
-```
+```python
 121
 Palindrome
 ```
