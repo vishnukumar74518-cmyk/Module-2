@@ -40,7 +40,7 @@ for i in range(n):
         print(num, end=" ")
 
     print()
-    ```
+```
 
 ## Sample Output
 ```python
