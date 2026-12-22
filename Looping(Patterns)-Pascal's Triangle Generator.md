@@ -46,5 +46,13 @@ for i in range(n):
 ```python
 5
 ```
+## Output
+```python
+ 1
+   1 1
+  1 2 1
+ 1 3 3 1
+1 4 6 4 1
+```
 ## Result
 Thus, the Python program to generate Pascal's Triangle based on the number of rows entered by the user was executed successfully.
